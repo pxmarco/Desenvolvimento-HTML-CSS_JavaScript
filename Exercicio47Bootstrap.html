@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Enter your description here" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Exemplo 47 - Bootstrap</title>
+    <style>
+         .painel {
+            box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+            font-weight: bold;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container-sm">
+        <div class="card mt-4 painel">
+            <div class="card-header bg-primary text-white">
+                Item Venda
+            </div>
+            <div class="card-body">
+                <div class="text-end">
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                        Item Venda
+                    </button>
+                </div>
+                <div>
+                    <h4>Items Cadastrados</h4>
+                    <table class="table table-hover table-bordered border-dark">
+                        <thead class="bg-primary text-white">
+                            <tr>
+                                <th scope="col">ID do produto</th>
+                                <th scope="col">ID da venda</th>
+                                <th scope="col">Quantidade do Produto</th>
+                                <th scope="col">Preço unitário</th>
+                               
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>6546456</td>
+                                <td>FWE456343</td>
+                                <td>5</td>
+                                <td>10,99</td>
+                                
+                            </tr>
+                            <tr>
+                                <td>6546456</td>
+                                <td>FWE456343</td>
+                                <td>5</td>
+                                <td>10,99</td>
+                                
+                            </tr>
+                            <tr>
+                                <td>6546456</td>
+                                <td>FWE456343</td>
+                                <td>5</td>
+                                <td>10,99</td>
+                                
+                            </tr>
+                            <tr>
+                                <td>6546456</td>
+                                <td>FWE456343</td>
+                                <td>5</td>
+                                <td>10,99</td>
+                               
+                            </tr>
+                            <tr>
+                                <td>6546456</td>
+                                <td>FWE456343</td>
+                                <td>5</td>
+                                <td>10,99</td>
+                                
+                            </tr>
+                            <tr>
+                                <td>6546456</td>
+                                <td>FWE456343</td>
+                                <td>5</td>
+                                <td>10,99</td>
+                                
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-sm">
+        
+    </div>
+    <!-- Button trigger modal -->
+    
+    <!-- Modal -->
+    <div class="modal fade painel" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    Cadastro do Item
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="col-6">
+                        <label for="cboProduto">Produto</label>
+                        <select class="form-select" aria-label="Default select example">
+                            <option value="" selected disabled>Selecione um Produto</option>
+                            <option value="1">126538</option>
+                            <option value="2">886792</option>
+                            <option value="3">923994</option>
+                            <option value="4">541792</option>
+                        </select>
+                    </div>
+                    <div class="row">
+                        <div class="col-6">
+                            <label for="cboVenda">Venda</label>
+                            <select class="form-select" aria-label="Default select example">
+                                <option value="" selected disabled>Selecione uma venda</option>
+                                <option value="1">FGE23546436</option>
+                                <option value="2">HGT56745789</option>
+                                <option value="3">KGH47999866</option>
+                                <option value="4">JMK11233216</option>
+                            </select>
+                        </div>
+                        <div class="col-3">
+                            <label for="">Quantidade</label>
+                            <input type="text" name="" id="" class="form-control">
+                        </div>
+                        <div class="col-3">
+                            <label for="">Valor</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="10,99">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary">Salvar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+
+</html>

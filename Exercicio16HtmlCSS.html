@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 16 HTML - CSS</title>
+    <style>
+        #div1{
+            margin: 25px auto;
+            border-left: darkred solid 5px;
+            padding: 20px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;;
+        }
+        #txtNome{
+            border: solid red 1px;
+            width: 400px;
+            display: block;
+            font-size: 2em;
+        }
+        #txtDataNascimento{
+            border: solid green 1px;
+            width: 400px;
+            border-radius: 20px;
+            display: block;
+            font-size: 2em;
+        }
+        #txtAnoNascimento{
+            border: solid lightskyblue 1px;
+            width: 400px;
+            border-radius: 30px;
+            display: block;
+            font-size: 2em;
+        }
+        #estiloButton{
+            border: solid lightseagreen;
+            border-radius: 100px;
+            font-weight: bold;
+            color: black;
+            font-size: 2em;
+            background-color: rgb(103, 148, 103);
+        }
+    </style>
+</head>
+<body>
+    <h1>Seletor de ID</h1>
+    <div>
+        <p>O seletor de ID é aquele que aplica a regra css a um componente html que tenha um atributo id no componente HTML. Esse seletor de id deve ser aplicado a um único elemento HTML, haja vista, que o id em tese deve ser único. Além disso, esse seletor terá prioridade máxima sobre os demais seletores (de classe e de tipo)</p>
+    </div>
+    <div>
+        <p>Neste exemplo estamos utilizando seletores de id para estilizar o documneto html: </p>
+    </div>
+    <form action="post">
+    <fieldset>
+        <legend>Fomrulário</legend>
+        <div>
+            <label for="">Nome</label>
+            <input type="text" name="txtNome" id="txtNome"><br><br>
+        </div>
+        <div>
+            <label for="">Data de Nascimento</label>
+            <input type="date" name="txtDataNascimento" id="txtDataNascimento"><br><br>
+        </div>
+        <div>
+            <label for="">Ano Nascimento</label>
+            <input type="number" name="txtAnoNascimento" id="txtAnoNascimento"><br><br>
+        </div>
+        <div>
+            <button id="estiloButton" type="submit">Enviar</button>
+        </div>
+    </fieldset>
+    </form>
+</body>
+</html>

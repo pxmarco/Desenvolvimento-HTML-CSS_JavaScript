@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 12 HTML</title>
+</head>
+
+<body>
+    <h1>Exemplo 12 HTML - Formulários</h1>
+    <form action="paginaDestino.asmx" method="get">
+        <fieldset>
+            <legend>Dados pessoais</legend>
+            <div>
+                <label for="">Nome</label>
+                <input type="text" name="txtNome" id="txtNome" required autofocus>
+            </div>
+            <br>
+            <div>
+                <label for="">Ano Nascimento</label>
+                <input type="number" name="txtAnoNascimento" id="txtAnoNascimento" required min="1950" max="2100">
+            </div>
+            <br>
+            <div>
+                <label for="">Estado civil</label> <br>
+                <select name="cboEstadoCivil" id="cboEstado Civil">
+                    <option value="1">Casado</option>
+                    <option value="2">Solteiro</option>
+                    <option value="3">Divorciado</option>
+                    <option value="4">Viuvo</option>
+                    <option value="5">União estável</option>
+                    <option value="6">Outros</option>
+                </select>
+            </div>
+            <br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Dados profissionais</legend>
+            <div>
+                <label for="">Natureza do cargo</label>
+                <input type="checkbox" name="chkNaturezaCargo" id="chkNaturezaCargo" value="1">Gerência
+                <input type="checkbox" name="chkNaturezaCargo" id="chkNaturezaCargo" value="2">Financeiro
+                <input type="checkbox" name="chkNaturezaCargo" id="chkNaturezaCargo" value="3">Recepção
+                <input type="checkbox" name="chkNaturezaCargo" id="chkNaturezaCargo" value="4">Administrativo
+                <input type="checkbox" name="chkNaturezaCargo" id="chkNaturezaCargo" value="5">Jurídico
+            </div>
+            <br>
+            <div>
+                <label for="">Escolha uma área de interesse</label>
+                <input type="radio" name="rdArea" id="rdArea" value="1">Full Stack
+                <input type="radio" name="rdArea" id="rdArea" value="2">Front End
+                <input type="radio" name="rdArea" id="rdArea" value="3">Back End
+                <input type="radio" name="rdArea" id="rdArea" value="4">Ciber segurança
+                <input type="radio" name="rdArea" id="rdArea" value="5">Banco de dados
+            </div>
+            <br>
+            <div>
+                <label for="">Mini Currículo</label><br>
+                <textarea name="txtMiniCurriculo" id="txtMiniCurriculo" maxlength="300" cols="50" rows="10">
+                </textarea>
+            </div>
+        </fieldset>
+        <div>
+            <button type="submit">Cadastrar</button>
+        </div>
+    </form>
+</body>
+
+</html>

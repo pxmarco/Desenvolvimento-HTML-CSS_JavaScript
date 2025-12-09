@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<title>Exemplo 53 - JavaScript</title>
+</head>
+<body>
+    <div class="container-sm">
+        <div class="alert alert-primary" role="alert">
+            <h2>Uso dos métodos (Push, pop, sort, lastIndexOf e IndexOf)</h2>
+            <script>
+                var vetor1=[];
+                vetor1.push("Jose");
+                vetor1.push("Maria");
+                vetor1.push("Joao");
+                vetor1.push("Pedro");
+                vetor1.push("Lara");
+                vetor1.push("Robson");
+                vetor1.push("Bruno");
+                vetor1.push("Libbi");
+                vetor1.push("Taina");
+                vetor1.push("Tiago");
+                document.write(vetor1);
+                document.write("<br>");
+                document.write("<h3>Usando o método pop para retirar o último elemento da lista. Neste exemplo aplicamos o pop 3 vezes </h3>");
+                vetor1.pop();
+                vetor1.pop();
+                vetor1.pop();
+                document.write(vetor1);
+                document.write("<br>");
+                document.write("<h3>Usando o método IndexOf para descobrir um elemento a partir do seu índice </h3>");
+                var indice = vetor1.indexOf("Joao")
+                document.writeln("O índice do elemento Joao é "+indice)
+                document.write("<br>");
+                document.write("<br>");
+                vetor1.push("Lara");
+                vetor1.push("Rafael");
+                vetor1.push("Lara");
+                document.write(vetor1);
+                document.write("<br>");
+                document.write("<br>");
+                var ultimoIndice = vetor1.lastIndexOf("Lara");
+                document.writeln("O último índice do elemento Lara é "+ultimoIndice)
+                document.write("<br>");
+                document.write("<br>");
+                document.write("<h5>Usando o método sort para ordenar o vetor</h5>");
+                document.write(vetor1.sort());
+
+            </script>
+        </div>
+    </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+</html>

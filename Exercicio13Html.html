@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 13 HTML</title>
+</head>
+
+<body>
+    <h1>Exemplo 13 HTML - Formulários</h1>
+    <br>
+    <h2>Formulário de cadastro</h2>
+    <br>
+    <form action="paginaDestino.asmx" method="get">
+        <fieldset>
+            <legend>Dados pessoais</legend>
+            <div>
+                <label for="">CPF</label> <br>
+                <input type="text" name="txtCPF" id="txtCPF" required autofocus>
+            </div>
+            <br>
+            <div>
+                <label for="">RG</label> <br>
+                <input type="text" name="txtRG" id="txtRG" required>
+            </div>
+            <br>
+            <div>
+                <label for="">Digite o seu nome</label> <br>
+                <input type="text" name="txtNome" id="txtNome" required>
+            </div>
+            <br>
+            <div>
+                <label for="">Data de Nascimento</label> <br>
+                <input type="date" name="txtDate" id="txtDate" required min="01/01/1950" max="30/12/2100">
+            </div>
+            <br>
+            <div>
+                <label for="">Sexo</label> <br>
+                <input type="radio" name="rdArea" id="rdArea" value="1">Feminino
+                <input type="radio" name="rdArea" id="rdArea" value="2">Masculino
+            </div>
+            <br>
+            <div>
+                <label for="">Estado civil</label> <br>
+                <select name="cboEstadoCivil" id="cboEstado Civil">
+                    <option value="1">Casado</option>
+                    <option value="2">Solteiro</option>
+                    <option value="3">Divorciado</option>
+                    <option value="4">Viuvo</option>
+                    <option value="5">União estável</option>
+                    <option value="6">Outros</option>
+                </select>
+            </div>
+            <br>
+        </fieldset>
+        <br>
+        <div>
+            <button type="submit">Cadastrar</button>
+        </div>
+    </form>
+</body>
+
+</html>
